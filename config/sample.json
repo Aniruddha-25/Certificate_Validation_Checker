@@ -1,0 +1,63 @@
+{
+  "mongodb": {
+    "uri": "mongodb://localhost:27017",
+    "database": "certificates_db",
+    "collection": "certificates"
+  },
+  "openai": {
+    "api_key": "",
+    "model": "gpt-5.1"
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 5000,
+    "debug": false
+  },
+  "sample_certificates": [
+    {
+      "domain": "example.com",
+      "start_date": "2023-12-09",
+      "expires_on": "2025-12-10",
+      "status": "active",
+      "issuer": "Let's Encrypt",
+      "cert_type": "SSL/TLS",
+      "fingerprint": "abc123def456"
+    },
+    {
+      "domain": "api.example.com",
+      "start_date": "2023-12-09",
+      "expires_on": "2025-12-19",
+      "status": "active",
+      "issuer": "Let's Encrypt",
+      "cert_type": "SSL/TLS",
+      "fingerprint": "xyz789uvw012"
+    },
+    {
+      "domain": "mail.example.com",
+      "start_date": "2022-03-10",
+      "expires_on": "2026-03-10",
+      "status": "active",
+      "issuer": "DigiCert",
+      "cert_type": "SSL/TLS",
+      "fingerprint": "pqr345stu678"
+    },
+    {
+      "domain": "old.example.com",
+      "start_date": "2020-01-01",
+      "expires_on": "2024-01-01",
+      "status": "expired",
+      "issuer": "Comodo",
+      "cert_type": "SSL/TLS",
+      "fingerprint": "abc111def222"
+    },
+    {
+      "domain": "internal.example.com",
+      "start_date": "2023-12-09",
+      "expires_on": "2026-01-09",
+      "status": "active",
+      "issuer": "Internal CA",
+      "cert_type": "Self-Signed",
+      "fingerprint": "jkl567mno890"
+    }
+  ]
+}
